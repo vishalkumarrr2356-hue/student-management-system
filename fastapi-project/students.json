@@ -1,0 +1,64 @@
+{
+    "S001": {
+        "id": "S101",
+        "name": "Vishal",
+        "age": 24,
+        "course": "Python",
+        "marks": "94",
+        "email": "Vishalkumar@gmail.com"
+    },
+    "S003": {
+        "id": "S103",
+        "name": "Aman",
+        "age": 20,
+        "course": "Data science",
+        "marks": "89",
+        "email": "amankumar@gmail.com"
+    },
+    "S004": {
+        "name": "Sontu",
+        "age": 45,
+        "course": "web devlopment",
+        "marks": 100,
+        "email": "user@example.com"
+    },
+    "S005": {
+        "name": "Rahul",
+        "age": 56,
+        "course": "youtube",
+        "marks": 89,
+        "email": "rahul@example.com"
+    },
+    "S006": {
+        "id": "S106",
+        "name": "Vishal Kumar",
+        "age": 21,
+        "course": "python",
+        "marks": 100,
+        "email": "vishal@email.com"
+    },
+    "S007": {
+        "id": "S007",
+        "name": "Akash Kumar",
+        "age": 31,
+        "course": "java",
+        "marks": 100,
+        "email": "akash@email.com"
+    },
+    "S0047": {
+        "id": "S0047",
+        "name": "Vishal",
+        "age": 1,
+        "course": "A",
+        "marks": 100,
+        "email": "user@example.com"
+    },
+    "S0049": {
+        "id": "S0049",
+        "name": "Varsha",
+        "age": 20,
+        "course": "DBMS",
+        "marks": 80,
+        "email": "vishalkumarrr2356@gmail.com"
+    }
+}
